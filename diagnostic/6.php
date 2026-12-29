@@ -6,6 +6,16 @@
     <title>Document</title>
 </head>
 <body>
-    
+    <form action="6.php" method="post">
+    <label>model</label><br>
+    <input type="text" name="model">
+    <label>reference</label>
+    <input type="text" name="reference">
+    <label>price</label>
+    <input type="number" name="price">
+    <button>submit</button>
+    </form>
 </body>
 </html>
+
+<?php
